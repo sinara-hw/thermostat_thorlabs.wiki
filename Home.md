@@ -18,9 +18,6 @@ Thermostat is 2-channel temperature controller EEM based on the Thorlabs [MTD415
 - add unique ID chip for TM4C and identification purposes.
 
 
-### 2 channel 3U version
-![2 channel 3U version](https://github.com/sinara-hw/Thermostat/blob/master/DOC/Thermostat%203U_2.PNG)
-
 ### 4 channel 3U version with shared Ethernet controller
 ![](https://github.com/sinara-hw/Thermostat/blob/master/DOC/Thermostat%203U_4.PNG)
 
